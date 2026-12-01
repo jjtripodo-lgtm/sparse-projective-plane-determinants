@@ -22,12 +22,12 @@
       "sha256": "5e2e590c99d1f9eb765ae3692a4ee8204a4f9a3b66b7284bd24df0a0074e2c22"
     },
     "citation.bib": {
-      "bytes": 680,
-      "sha256": "f1cc41eb72403fdbcadf8bff018aa8100e1590769b5c009676a9e10df89d51e8"
+      "bytes": 1177,
+      "sha256": "eed07bf5fecb03e3ae7aed03aca8bf1d2dad321c119113c485f0c0e8d6c71cfd"
     },
     "CITATION.cff": {
-      "bytes": 2116,
-      "sha256": "7df39bb94294263365d049f0e46861376da0bbc99b5480bb5d66cbb534e1a1db"
+      "bytes": 2150,
+      "sha256": "53f194e1b32df561c2d82312ca2685c8f9f0016f173a0daae2308a7d3956f07b"
     },
     "companion/audit/density7_coupled/BodyAudit.lean": {
       "bytes": 4958,
@@ -674,8 +674,8 @@
       "sha256": "5a65c53386523297f92e243c0d190e214de32b221e13b5f999a4bed8e1d27212"
     },
     "PALOMAR_READINESS.md": {
-      "bytes": 3565,
-      "sha256": "7d1393f8846ea2e9a20a3f6496be9b85f58f5558ae94b1d3d3286e0da9d02ef3"
+      "bytes": 2666,
+      "sha256": "71727d3ed6714250b9cff6fda6576b5bafaef391d042c1942e311a6dbcd296c5"
     },
     "paper.pdf": {
       "bytes": 424861,
@@ -698,20 +698,20 @@
       "sha256": "4a3e45101a63481e5f0e15141ba32c2b6c15e72be6deb071c7380a48c08bdfd7"
     },
     "publication_history/README.md": {
-      "bytes": 940,
-      "sha256": "09eae66cc2d021dddec676436252a2d3c8f25f15b4e53f37d48cd7b00fd1d3db"
+      "bytes": 1369,
+      "sha256": "10b8ac06e3873324fbe0f73194dbfb65beeb9ff93465684b7d428ba1dd8224b7"
     },
     "READER_GUIDE.md": {
       "bytes": 4216,
       "sha256": "2cadcdebd541cf5626da3ce2bb7a8ba3531bb1fb3e62bdbab8ff7f31b029b261"
     },
     "README.md": {
-      "bytes": 4579,
-      "sha256": "d6ca06b556e38e90babb5464af131e0a38428e92cf681350a0501190119fcfbd"
+      "bytes": 4749,
+      "sha256": "31d035ee7e9b8dc627424baf19136a401433e2dc9e3714d8424611d7039a3641"
     },
     "RELEASE_NOTES.md": {
-      "bytes": 2122,
-      "sha256": "a27bbbc48bc3f19d1d5c963d289399050ab5ca6cb4746128c084d07931441393"
+      "bytes": 2234,
+      "sha256": "042eb2bc71a8c768a4e0e135333b6b512b5be1b727ad448dafa0c95e3f64f031"
     },
     "REPRODUCE.md": {
       "bytes": 3161,
@@ -770,8 +770,8 @@
       "sha256": "0ed252bfc7abbb11965bf9a878d11cd61f7c322e81b79fec8e1f2b535fae5bbd"
     },
     "VERSION.json": {
-      "bytes": 2610,
-      "sha256": "17ca3718873c6c6f90cb731471cf033e1b18fa9712ac621d29ad0e200341905f"
+      "bytes": 3085,
+      "sha256": "78f7087bf60aa30628bfdbd9f16e004ab20fb93804e4cd1629bfcd3ef0e21035"
     },
     "companion/scalar/validation/independent_edge_check.py": {
       "bytes": 3074,

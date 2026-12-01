@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the Hexagon preprint hexagon:2610.00457 (v1 is manuscript version 1.0.0). This repository holds manuscript version 1.1.0, same theorem and proof, not yet posted to Hexagon. The former Zenodo DOI is historical."
+message: "Cite the version you used. Manuscript version 1.1.0 was submitted as a revision of Hexagon work 2610.00457 on 1 December 2026 and is awaiting moderation. The published v1 corresponds to manuscript version 1.0.0. The former Zenodo DOI is historical."
 type: software
 license: MIT
 title: "Projective-plane determinant bounds for sparse binary matrices"

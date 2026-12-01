@@ -2,9 +2,9 @@
 
 John Tripodo | [ORCID](https://orcid.org/0009-0006-9180-4953) | manuscript version 1.1.0 (1 December 2026)
 
-**Start here:** [paper.pdf](paper.pdf) (version 1.1.0) · [Lean formalization](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean) (formal statements in its `Challenge.lean`) · [Reader guide](READER_GUIDE.md) · [What changed](CHANGES.md)
+**Start here:** [paper.pdf](paper.pdf) (version 1.1.0) · [Lean formalization](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/tree/abdb961c27679d2ba91922d340d1296e13ac2ee2) (formal statements in its `Challenge.lean`) · [Reader guide](READER_GUIDE.md) · [What changed](CHANGES.md)
 
-**Published record:** [Hexagon preprint hexagon:2610.00457v1](https://hexagonmath.org/2610.00457v1) is manuscript version 1.0.0 ([pinned PDF](https://github.com/jjtripodo-lgtm/sparse-projective-plane-determinants/blob/3e247aa28d47cb40f252f22df3db143d0bc8ceac/paper.pdf)). Version 1.1.0 has the same theorem and proof with a revised exposition; it has not yet been posted to Hexagon. Hexagon is a moderated preprint server, not peer review.
+**Published record:** [Hexagon preprint hexagon:2610.00457v1](https://hexagonmath.org/2610.00457v1) is manuscript version 1.0.0 ([pinned PDF](https://github.com/jjtripodo-lgtm/sparse-projective-plane-determinants/blob/3e247aa28d47cb40f252f22df3db143d0bc8ceac/paper.pdf)). Hexagon received manuscript version 1.1.0 as a revision of work 2610.00457 on 1 December 2026. The revision compiled and is awaiting moderation. The publicly available Hexagon version is v1. Hexagon is a moderated preprint server, not peer review.
 
 **Other public papers:** [Separated distances](https://github.com/jjtripodo-lgtm/erdos-670-fixed-dimension) · [Double Hall](https://github.com/jjtripodo-lgtm/double-hall-optimal-degree).
 
@@ -31,7 +31,7 @@ Not proved here: density 15, any all-density statement, and the existence or non
 | Written proof, [paper.pdf](paper.pdf) | Theorem and equality classification | Not peer reviewed |
 | Exact-integer certificate, `companion/scalar/` | The one computer-assisted lemma of the written proof | Reproduces in seconds; see [REPRODUCE.md](REPRODUCE.md) |
 | Lean 4 formalization, [sparse-binary-determinant-bounds-lean](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean) | The inequalities and the equality cases (in row-class form) | Built from source 1 Dec 2026; standard axioms only |
-| `lake comparator` on that repository | `Solution` proves exactly the `Challenge` statements | Passed locally with three kernels; not yet a registry entry |
+| `lake comparator` on that repository | `Solution` proves exactly the `Challenge` statements | All seven comparisons passed locally with three kernels. Palomar received the release for verification. |
 
 Details and limits are in [FORMAL_SCOPE.md](FORMAL_SCOPE.md) and [verification/FRESH_LEAN_REPLAY_2026-12-01.md](verification/FRESH_LEAN_REPLAY_2026-12-01.md). A machine check certifies the formal statements. It does not establish novelty, and no independent human review of the mathematics has taken place.
 
