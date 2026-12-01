@@ -1,11 +1,11 @@
 {
   "paper_id": "sparse",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "AVAILABLE_ON_GITHUB",
   "original_tex_sha256": "6939b573f037decad45669141e038010a86a1ab1e163af2e2d4e003e4152385a",
   "original_pdf_sha256": "fd1ccc7d20492692c33e8c339b6191152f1773f47d3cbd2c4de99c788d36bb92",
-  "paper_tex_sha256": "3983c2ef78e942fe606a4051ff1cf1419db213833bd0a0a55a244ede691c7d6d",
-  "paper_pdf_sha256": "90088f96c8d64ad85b02231490787d2e1551a38755d41d0b03ef1393543af47c",
+  "paper_tex_sha256": "b9b86a46dfcbc8b577a3148613669a92840569503d29ecd80c5ef7877762de86",
+  "paper_pdf_sha256": "27ed5c9e983a4b6178f09f01acc39c67d72e94700ce32198bf2e4851b3451eab",
   "paper_doi": null,
   "software_doi": null,
   "hexagon_id": "2610.00457v1",
@@ -14,18 +14,30 @@
   "proposed_repository": "jjtripodo-lgtm/sparse-projective-plane-determinants",
   "manuscript_license": "CC-BY-4.0",
   "code_license": "MIT",
-  "fresh_lean_replay": false,
+  "fresh_lean_replay": true,
   "hexagon_status": "PUBLISHED_EMAIL_CONFIRMED",
   "hexagon_url": "https://hexagonmath.org/2610.00457?version=1",
   "hexagon_published_on": "2026-10-22",
   "hexagon_source": "Hexagon publication confirmation email; public page/PDF byte identity not independently rechecked",
   "repository_status": "PUBLIC_REPOSITORY_CREATED",
-  "paper_url": "https://github.com/jjtripodo-lgtm/sparse-projective-plane-determinants/blob/3e247aa28d47cb40f252f22df3db143d0bc8ceac/paper.pdf",
+  "paper_url": "https://github.com/jjtripodo-lgtm/sparse-projective-plane-determinants/blob/main/paper.pdf",
   "historical_zenodo_deposit": {
     "doi": "10.5281/zenodo.23550379",
     "record_url": "https://zenodo.org/records/23550379",
     "status": "DEPOSIT_WITHDRAWN",
     "withdrawn_on": "2026-10-22",
     "note": "The Zenodo deposit was withdrawn by the author. The manuscript remains available on GitHub; its scientific content and license are unchanged."
-  }
+  },
+  "version_1_0_0": {
+    "paper_tex_sha256": "3983c2ef78e942fe606a4051ff1cf1419db213833bd0a0a55a244ede691c7d6d",
+    "paper_pdf_sha256": "90088f96c8d64ad85b02231490787d2e1551a38755d41d0b03ef1393543af47c",
+    "hexagon_id": "2610.00457v1",
+    "note": "Hexagon 2610.00457v1 is manuscript version 1.0.0.",
+    "paper_url": "https://github.com/jjtripodo-lgtm/sparse-projective-plane-determinants/blob/3e247aa28d47cb40f252f22df3db143d0bc8ceac/paper.pdf"
+  },
+  "fresh_lean_replay_note": "All 98 frozen 1.0.0 modules compiled from source on Lean 4.31.0-rc1. The old top-level build exited nonzero because its library glob expects an absent root module. The port passed the full Lean 4.35.0-rc2 build and local Comparator. See verification/FRESH_LEAN_REPLAY_2026-12-01.md.",
+  "lean_repository": "https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean",
+  "hexagon_v2_status": "NOT_SUBMITTED",
+  "palomar_status": "NOT_SUBMITTED_LOCAL_COMPARATOR_PASS",
+  "manuscript_date": "2026-12-01"
 }

@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "Published Hexagon preprint hexagon:2610.00457v1; cite the versioned record and pinned GitHub PDF. The former Zenodo DOI is historical."
+message: "Cite the Hexagon preprint hexagon:2610.00457 (v1 is manuscript version 1.0.0). This repository holds manuscript version 1.1.0, same theorem and proof, not yet posted to Hexagon. The former Zenodo DOI is historical."
 type: software
 license: MIT
 title: "Projective-plane determinant bounds for sparse binary matrices"
-version: "1.0.0"
+version: "1.1.0"
 authors:
   - family-names: Tripodo
     given-names: John
     orcid: https://orcid.org/0009-0006-9180-4953
-abstract: "For every integer density r from 3 through 14, a binary square matrix with e ones satisfies an explicit affine-exponential determinant bound. Under e <= r n this gives the projective-plane determinant rate, with equality precisely for direct sums of projective-plane incidence matrices of order r-1. Individual row and column degrees are unrestricted. The written proof uses an exact finite scalar certificate with rigorous unbounded-degree tails; the companion contains a pinned 98-module Lean mathematics closure."
+abstract: "For every integer density r from 3 through 14, a binary square matrix with e ones satisfies an explicit affine-exponential determinant bound. Under e <= r n this gives the projective-plane determinant rate, with equality precisely for direct sums of projective-plane incidence matrices of order r-1. Individual row and column degrees are unrestricted. The written proof uses an exact finite scalar certificate with rigorous unbounded-degree tails; a Lean 4 formalization of the inequalities and equality cases is at https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean."
 keywords:
   - "sparse matrices"
   - "determinants"

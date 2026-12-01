@@ -44,3 +44,11 @@ The primary checker uses standard Python exact integer arithmetic. The independe
 ## Statement boundary
 
 The final matrix hypotheses are actual zero-one entries and the specified total-entry budget; no row/column cap or externally supplied scalar certificate is assumed by the concrete endpoints. External projective-plane existence/nonexistence results are not formalized. An axiom audit does not establish novelty or replace reading the encoded statement. The recorded exact sources remain unchanged from the pinned mathematical snapshot; newly assembling this bundle is not itself a new Lean execution.
+
+## Version 1.1.0 notes
+
+The Lean sources in this directory are unchanged from version 1.0.0. On 1 December 2026 they were built from source with the pinned toolchain and Mathlib (`lake exe cache get`, then `lake build`); all 98 modules compiled and the endpoint theorems depend only on `propext`, `Classical.choice` and `Quot.sound`. See `../verification/FRESH_LEAN_REPLAY_2026-12-01.md`. Lake reports a nonzero status at the very end only because the library glob expects a root file `SparseComponent.lean` that this package does not have; no module fails.
+
+The maintained port to Lean 4.35.0-rc2, with a `Challenge`/`Solution` pair for Comparator, is the repository [sparse-binary-determinant-bounds-lean](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean).
+
+Two further controls for the written proof were added under `scalar/validation/`: `independent_edge_check.py` (mpmath) and `small_matrix_search.py` (NumPy). See `../REPRODUCE.md`.
