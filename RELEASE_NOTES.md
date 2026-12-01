@@ -1,17 +1,18 @@
-# Manuscript version 1.0.0
+# Manuscript version 1.1.0 (1 December 2026)
 
-John Tripodo is the sole named author. Manuscript: CC BY 4.0. Original code:
-MIT. Third-party notices and exact dependency commits are preserved.
+John Tripodo is the sole named author. Manuscript: CC BY 4.0. Code and formalization: MIT.
 
-The release contains the readable PDF, TeX source, deterministic build script,
-reproduction sources, verification receipts, exact file manifest, citation
-metadata, assumptions and AI-assistance disclosure. Read REPRODUCE.md for
-commands and FORMAL_SCOPE.md for the precise verification boundary.
+Version 1.1.0 revises the exposition of the manuscript and ports the Lean formalization to Lean 4.35.0-rc2. The theorem, the constants, the scalar certificate and the proof are unchanged from version 1.0.0. See `CHANGES.md` for the list of changes and `PORT_NOTES.md` for the port.
 
-Internal written review and the scoped computational replays found no blocking
-defect. No external human peer review or fresh Lean compilation is claimed.
-The manuscript's mathematical content is unchanged by the final licensing pass.
+New in this release:
 
-Hosting update, 22 October 2026: the author voluntarily withdrew the Zenodo deposit following review of repository eligibility, formerly DOI https://doi.org/10.5281/zenodo.23550379. The unchanged manuscript remains available at https://github.com/jjtripodo-lgtm/sparse-projective-plane-determinants/blob/3e247aa28d47cb40f252f22df3db143d0bc8ceac/paper.pdf. See publication_history/README.md for preserved deposition metadata.
-Hexagon submission 2610.00457v1 was last recorded as awaiting moderation, not public.
-VERSION.json records repository and publication status.
+- A fresh from-source Lean build of the frozen version-1.0.0 sources on their original pin, and of the ported sources. Both passed.
+- `Challenge.lean`, `Solution.lean`, `comparator.json` and `formalization.yaml`; `lake comparator` accepts the pair locally with three kernels.
+
+Not claimed: external human peer review, a registry entry, or a priority determination. Version 1.1.0 has not been posted to Hexagon; the published Hexagon record `2610.00457v1` is version 1.0.0. `VERSION.json` records the status.
+
+# Manuscript version 1.0.0 (21 October 2026)
+
+The release contained the readable PDF, TeX source, deterministic build script, reproduction sources, verification receipts, exact file manifest, citation metadata, assumptions and AI-assistance disclosure. Internal written review and the scoped computational replays found no blocking defect. No external human peer review or fresh Lean compilation was claimed.
+
+Hosting update, 22 October 2026: the author voluntarily withdrew the Zenodo deposit following review of repository eligibility, formerly DOI https://doi.org/10.5281/zenodo.23550379. The unchanged version-1.0.0 manuscript remains available at https://github.com/jjtripodo-lgtm/sparse-projective-plane-determinants/blob/3e247aa28d47cb40f252f22df3db143d0bc8ceac/paper.pdf. See publication_history/README.md for preserved deposition metadata. Hexagon published the manuscript as 2610.00457v1 on 22 October 2026.

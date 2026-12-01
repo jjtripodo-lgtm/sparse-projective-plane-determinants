@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fail-closed export-content integrity check, not a proof verifier.
 
-The manifest excludes itself, .git, .reproduce, and Python bytecode caches.
+The manifest excludes itself, .git, .reproduce, .lake, and Python bytecode caches.
 All other files must be listed exactly. Symlinks and unexpected files fail.
 """
 from pathlib import Path
@@ -16,7 +16,7 @@ actual = {}
 errors = []
 for path in sorted(root.rglob('*')):
     rel = path.relative_to(root)
-    if any(part in ('.git', '.reproduce', '__pycache__') for part in rel.parts):
+    if any(part in ('.git', '.reproduce', '__pycache__', '.lake') for part in rel.parts):
         continue
     if path.is_symlink():
         errors.append('Symlink: '+str(rel))
@@ -52,7 +52,7 @@ if rep.exists():
 result = {'status':'FAIL' if errors else 'PASS_EXPORT_INTEGRITY',
           'checked_files':len(expected),'bibliography_keys':len(bib),'cited_keys':len(cited),
           'latex_labels':len(labels),'errors':errors,
-          'fresh_lean_compilation':False,
+          'fresh_lean_compilation_by_this_script':False,
           'note':'Integrity does not establish mathematics, rights, registration, or publication.'}
 print(json.dumps(result,indent=2))
 raise SystemExit(bool(errors))

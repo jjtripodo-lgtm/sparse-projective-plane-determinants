@@ -1,11 +1,11 @@
 {
   "paper_id": "sparse",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "AVAILABLE_ON_GITHUB",
   "original_tex_sha256": "6939b573f037decad45669141e038010a86a1ab1e163af2e2d4e003e4152385a",
   "original_pdf_sha256": "fd1ccc7d20492692c33e8c339b6191152f1773f47d3cbd2c4de99c788d36bb92",
-  "paper_tex_sha256": "3983c2ef78e942fe606a4051ff1cf1419db213833bd0a0a55a244ede691c7d6d",
-  "paper_pdf_sha256": "90088f96c8d64ad85b02231490787d2e1551a38755d41d0b03ef1393543af47c",
+  "paper_tex_sha256": "4e6010d1cc4f62cfeadf52e0c2a23aebdd94a05b2c749667e246685ed9a16c36",
+  "paper_pdf_sha256": "416cfd26ad75f304ae82f64e60864871699d11cdfbcf58de2b770f75360dc03b",
   "paper_doi": null,
   "software_doi": null,
   "hexagon_id": "2610.00457v1",
@@ -14,7 +14,7 @@
   "proposed_repository": "jjtripodo-lgtm/sparse-projective-plane-determinants",
   "manuscript_license": "CC-BY-4.0",
   "code_license": "MIT",
-  "fresh_lean_replay": false,
+  "fresh_lean_replay": true,
   "hexagon_status": "PUBLISHED_EMAIL_CONFIRMED",
   "hexagon_url": "https://hexagonmath.org/2610.00457?version=1",
   "hexagon_published_on": "2026-10-22",
@@ -27,5 +27,16 @@
     "status": "DEPOSIT_WITHDRAWN",
     "withdrawn_on": "2026-10-22",
     "note": "The Zenodo deposit was withdrawn by the author. The manuscript remains available on GitHub; its scientific content and license are unchanged."
-  }
+  },
+  "version_1_0_0": {
+    "paper_tex_sha256": "3983c2ef78e942fe606a4051ff1cf1419db213833bd0a0a55a244ede691c7d6d",
+    "paper_pdf_sha256": "90088f96c8d64ad85b02231490787d2e1551a38755d41d0b03ef1393543af47c",
+    "git_commit_frozen_lean_sources": "4b6c73baa4fb6afdaac83d114cea82987a39c6ec",
+    "hexagon_id": "2610.00457v1",
+    "note": "Hexagon 2610.00457v1 is manuscript version 1.0.0."
+  },
+  "fresh_lean_replay_note": "Local from-source builds on 1 December 2026 of the frozen 1.0.0 sources (Lean 4.31.0-rc1) and the ported 1.1.0 sources (Lean 4.35.0-rc2); see verification/FRESH_LEAN_REPLAY_2026-12-01.md. Not an external verification.",
+  "hexagon_v2_status": "NOT_SUBMITTED",
+  "palomar_status": "NOT_SUBMITTED_LOCAL_COMPARATOR_PASS",
+  "manuscript_date": "2026-12-01"
 }

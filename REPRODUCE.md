@@ -1,34 +1,65 @@
 # Reproduction
 
-From the root of a freshly extracted export:
+## File integrity and the manuscript
 
 ```sh
 python3 verify_package.py
-mkdir -p .reproduce
 python3 build_paper.py
 ```
 
-The build writes .reproduce/manuscript/paper.pdf and preserves the frozen paper.pdf. With the same TeX Live 2023 installation and fonts used in this audit, byte-identical output was checked from a second standalone copy. Across TeX installations typography and PDF bytes may differ; inspect the full output and the recorded tool version. No shell escape is enabled.
+The build writes `.reproduce/manuscript/paper.pdf` and leaves `paper.pdf` untouched. With TeX Live 2023 (pdfTeX 1.40.25) and Latin Modern the output is byte-identical to the committed `paper.pdf`. Other TeX installations may change typography and bytes. No shell escape is used.
 
-The proof-critical scalar check uses Python 3.10 or later and the standard library:
+## The exact scalar certificate of the written proof
+
+Python 3.10 or later, standard library only:
 
 ```sh
+mkdir -p .reproduce
 cd companion/scalar
 python3 verify_family_exact.py --output ../../.reproduce/exact.json
 python3 -O verify_family_exact.py --output ../../.reproduce/exact-O.json
 cmp ../../.reproduce/exact.json ../../.reproduce/exact-O.json
 cmp ../../.reproduce/exact.json certificates/exact_family.json
 cd ../..
-python3 companion/check_publication_sources.py --root companion --manifest companion/MAIN_RELEASE_SOURCE_MANIFEST.json
-python3 companion/test_publication_checkers.py
 ```
 
-The optional independent symbolic/enclosure check requires `sympy==1.14.0` (with `mpmath==1.3.0`). Run:
+This is the only computation the written proof depends on (Lemma 5 and the peeling margins).
+
+## Controls (not proof premises)
+
+These need the optional packages in `requirements-optional.txt`; the small-matrix search also needs NumPy.
 
 ```sh
 python3 companion/scalar/validation/check_exact_checker.py companion/scalar/verify_family_exact.py
+python3 companion/scalar/validation/independent_edge_check.py
+python3 companion/scalar/validation/small_matrix_search.py
 ```
 
-It derives the edge polynomial from the vertex deficit, checks exact interval operations against rational fractions, and checks all anchor tangencies. The alternative outward-rounded checker and exact finite-field plane witnesses are in `companion/scalar/validation/`.
+- `check_exact_checker.py` derives the expanded edge polynomial symbolically and tests the interval arithmetic against exact fractions.
+- `independent_edge_check.py` re-derives the edge inequality from the tangent definition of `T_r` with mpmath interval arithmetic, without using the expanded formula or the main checker. It reproduces the last column of Table 1 and takes about a minute.
+- `small_matrix_search.py` checks every binary matrix of order at most 5 against the all-count bound for every `r`, checks equality for planes of orders 2, 3, 5, 7, 11 and 13, and hill-climbs at orders 6 to 10. It takes about a minute.
 
-For a fresh Lean build, use exactly the toolchain and all package commits in DEPENDENCIES.json; do not update Lake pins. Follow companion/README.md. The driver compiles all 98 owned mathematics modules and audits the endpoints while reusing separately obtained, hashed mathlib dependencies. That is distinct from rebuilding mathlib from source. This release audit checked the closure and source hashes; no fresh Lean execution was available in the audit environment.
+## The Lean formalization
+
+Requirements: [elan](https://github.com/leanprover/elan), about 8 GiB of disk, network access for the Mathlib cache.
+
+```sh
+lake exe cache get
+lake build
+```
+
+This compiles the 98 proof modules, `Challenge` and `Solution` on the pinned toolchain (`lean-toolchain`) and dependencies (`lake-manifest.json`). Do not run `lake update`. The only expected `sorry` warnings are the five statement holes in `Challenge.lean`.
+
+To check that `Solution` proves exactly the `Challenge` statements with only the standard axioms (Linux, requires `bwrap`):
+
+```sh
+scripts/run_comparator.sh
+```
+
+To check that the Lean sources are the mechanical port of the frozen version-1.0.0 sources (needs the git history):
+
+```sh
+python3 scripts/check_port.py
+```
+
+To rebuild the frozen version-1.0.0 sources themselves, check out commit `4b6c73baa4fb6afdaac83d114cea82987a39c6ec` and follow `companion/README.md` there. The result of doing so on 1 December 2026 is recorded in `verification/FRESH_LEAN_REPLAY_2026-12-01.md`.
