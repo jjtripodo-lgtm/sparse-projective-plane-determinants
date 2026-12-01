@@ -31,7 +31,7 @@ Not proved here: density 15, any all-density statement, and the existence or non
 | Written proof, [paper.pdf](paper.pdf) | Theorem and equality classification | Not peer reviewed |
 | Exact-integer certificate, `companion/scalar/` | The one computer-assisted lemma of the written proof | Reproduces in seconds; see [REPRODUCE.md](REPRODUCE.md) |
 | Lean 4 formalization, [sparse-binary-determinant-bounds-lean](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean) | The inequalities and the equality cases (in row-class form) | Built from source 1 Dec 2026; standard axioms only |
-| `lake comparator` on that repository | `Solution` proves exactly the `Challenge` statements | All seven comparisons passed locally with three kernels. Palomar received the release for verification. |
+| `lake comparator` on that repository | `Solution` proves exactly the `Challenge` statements | [Manual preflight](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/actions/runs/46690367827) passed all seven statements. [Registry run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46693109866) stopped during toolchain installation. |
 
 Details and limits are in [FORMAL_SCOPE.md](FORMAL_SCOPE.md) and [verification/FRESH_LEAN_REPLAY_2026-12-01.md](verification/FRESH_LEAN_REPLAY_2026-12-01.md). A machine check certifies the formal statements. It does not establish novelty, and no independent human review of the mathematics has taken place.
 

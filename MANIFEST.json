@@ -674,8 +674,8 @@
       "sha256": "5a65c53386523297f92e243c0d190e214de32b221e13b5f999a4bed8e1d27212"
     },
     "PALOMAR_READINESS.md": {
-      "bytes": 2666,
-      "sha256": "71727d3ed6714250b9cff6fda6576b5bafaef391d042c1942e311a6dbcd296c5"
+      "bytes": 3206,
+      "sha256": "63ec7072f26fbbbded6dfe60d55158ba35219c283a2df7de20984ee6ab83bfc6"
     },
     "paper.pdf": {
       "bytes": 424861,
@@ -706,12 +706,12 @@
       "sha256": "2cadcdebd541cf5626da3ce2bb7a8ba3531bb1fb3e62bdbab8ff7f31b029b261"
     },
     "README.md": {
-      "bytes": 4749,
-      "sha256": "31d035ee7e9b8dc627424baf19136a401433e2dc9e3714d8424611d7039a3641"
+      "bytes": 4924,
+      "sha256": "5ba2ec3167a14150504828ec804ac8acd518658914514b812aee41aa3887f73d"
     },
     "RELEASE_NOTES.md": {
-      "bytes": 2234,
-      "sha256": "042eb2bc71a8c768a4e0e135333b6b512b5be1b727ad448dafa0c95e3f64f031"
+      "bytes": 2599,
+      "sha256": "9044378bc0f0367491f8d053c7d27f8a9f12d133e182f6b5aaeb14c3319dd977"
     },
     "REPRODUCE.md": {
       "bytes": 3161,
@@ -770,8 +770,8 @@
       "sha256": "0ed252bfc7abbb11965bf9a878d11cd61f7c322e81b79fec8e1f2b535fae5bbd"
     },
     "VERSION.json": {
-      "bytes": 3085,
-      "sha256": "78f7087bf60aa30628bfdbd9f16e004ab20fb93804e4cd1629bfcd3ef0e21035"
+      "bytes": 3451,
+      "sha256": "6b2c36a7829efcc7f94d76d4352bec8af3956f24ad46f3ee4ea059fc40e4cc55"
     },
     "companion/scalar/validation/independent_edge_check.py": {
       "bytes": 3074,

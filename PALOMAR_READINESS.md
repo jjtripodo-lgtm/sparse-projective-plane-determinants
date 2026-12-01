@@ -1,6 +1,6 @@
 # Palomar and Hexagon readiness (1 December 2026)
 
-Hexagon received manuscript version 1.1.0 as a revision of work 2610.00457 on 1 December 2026. The revision compiled and is awaiting moderation. The publicly available Hexagon version is v1. Palomar received the signed release on 1 December 2026 at 16:35 UTC and queued its mechanical verification.
+Hexagon received manuscript version 1.1.0 as a revision of work 2610.00457 on 1 December 2026. The revision compiled and is awaiting moderation. The publicly available Hexagon version is v1. The [manual Palomar preflight](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/actions/runs/46690367827) passed all seven comparisons with zero warnings or errors. Palomar received the signed release at 16:35 UTC on 1 December 2026. Its [registry run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46693109866) stopped while installing elan (HTTP 618), before it checked the proof. Registration is pending a registry-side rerun.
 
 This file replaces the dossier of 23 November 2026. Its blockers are resolved in a separate repository, following the pattern of the author's other registered formalizations: the Palomar package is [sparse-binary-determinant-bounds-lean](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean), and this paper repository keeps the version-1.0.0 Lean sources untouched.
 
@@ -11,7 +11,7 @@ This file replaces the dossier of 23 November 2026. Its blockers are resolved in
 | Lean files without `module` headers | All Lean files of the Lean repository use the module system; the largest has 3,248 lines; `Challenge.lean` has 169 lines |
 | Comparator never run | Passes locally: Lean kernel, NanoDa and con-ron accept; seven theorems match |
 | Licence scope | The Lean repository is MIT only; the CC BY 4.0 manuscript stays here |
-| Outside registration | All seven comparisons passed locally with three kernels. Palomar received the release for verification. |
+| Outside registration | [Manual preflight](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/actions/runs/46690367827) passed all seven statements. [Registry run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46693109866) stopped during toolchain installation. |
 
 ## Formal statements
 

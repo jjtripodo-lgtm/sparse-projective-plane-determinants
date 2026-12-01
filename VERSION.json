@@ -38,7 +38,7 @@
   "fresh_lean_replay_note": "All 98 frozen 1.0.0 modules compiled from source on Lean 4.31.0-rc1. The old top-level build exited nonzero because its library glob expects an absent root module. The port passed the full Lean 4.35.0-rc2 build and local Comparator. See verification/FRESH_LEAN_REPLAY_2026-12-01.md.",
   "lean_repository": "https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean",
   "hexagon_v2_status": "SUBMITTED_AWAITING_MODERATOR_REVIEW",
-  "palomar_status": "SUBMITTED_MECHANICAL_VERIFICATION",
+  "palomar_status": "SUBMITTED_REGISTRY_TOOLCHAIN_INSTALLATION_FAILED",
   "manuscript_date": "2026-12-01",
   "lean_commit": "abdb961c27679d2ba91922d340d1296e13ac2ee2",
   "hexagon_v2_submission": {
@@ -48,5 +48,9 @@
     "timestamp_precision": "minute",
     "source_package_sha256": "eae61917f6a06de7e462ceede72e78fcac9d0cb85a62927a89fb9be85e9aae07"
   },
-  "palomar_preflight_url": "https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/actions/runs/46690367827"
+  "palomar_preflight_url": "https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/actions/runs/46690367827",
+  "palomar_preflight_status": "PASS",
+  "palomar_preflight_checked_at": "2026-12-01T16:37:24Z",
+  "palomar_verification_run_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46693109866",
+  "palomar_verification_note": "Registry-owned runner stopped during pinned elan installation with HTTP 618, before theorem verification."
 }

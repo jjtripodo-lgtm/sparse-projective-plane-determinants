@@ -9,7 +9,7 @@ New in this release:
 - All 98 version-1.0.0 Lean modules compiled from source on their original pin. The top-level command exited nonzero because the old library glob expects an absent root module. The ported package passed the full `lake build`.
 - In the Lean repository: `Challenge.lean`, `Solution.lean`, `comparator.json` and `formalization.yaml`; `lake comparator` accepts the pair locally with three kernels.
 
-Hexagon received manuscript version 1.1.0 as a revision of work 2610.00457 on 1 December 2026. The revision compiled and is awaiting moderation. The publicly available Hexagon version is v1. Palomar received the signed release on 1 December 2026 at 16:35 UTC and queued its mechanical verification. See `VERSION.json` for the release records.
+Hexagon received manuscript version 1.1.0 as a revision of work 2610.00457 on 1 December 2026. The revision compiled and is awaiting moderation. The publicly available Hexagon version is v1. The [manual Palomar preflight](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/actions/runs/46690367827) passed all seven comparisons with zero warnings or errors. Palomar received the signed release at 16:35 UTC on 1 December 2026. Its [registry run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46693109866) stopped while installing elan (HTTP 618), before it checked the proof. Registration is pending a registry-side rerun. See `VERSION.json` for the release records.
 
 # Manuscript version 1.0.0 (21 October 2026)
 
