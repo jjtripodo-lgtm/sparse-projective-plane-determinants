@@ -18,8 +18,8 @@
       "sha256": "9fac498dff0dea993cd003d80694b3edb0d6f31a3f3eff7009573c0d2b23ebf6"
     },
     "CHANGES.md": {
-      "bytes": 2266,
-      "sha256": "8b3130b42c80597460c296e796fa58944f2ba5117cb265e445144fdb75a1d6e8"
+      "bytes": 2361,
+      "sha256": "5e2e590c99d1f9eb765ae3692a4ee8204a4f9a3b66b7284bd24df0a0074e2c22"
     },
     "citation.bib": {
       "bytes": 680,
@@ -678,12 +678,12 @@
       "sha256": "7d1393f8846ea2e9a20a3f6496be9b85f58f5558ae94b1d3d3286e0da9d02ef3"
     },
     "paper.pdf": {
-      "bytes": 424542,
-      "sha256": "acb1e91288c055668a292715d4753aeb52cb90c82c82a005365dd9dda5e52845"
+      "bytes": 424861,
+      "sha256": "27ed5c9e983a4b6178f09f01acc39c67d72e94700ce32198bf2e4851b3451eab"
     },
     "paper.tex": {
-      "bytes": 37804,
-      "sha256": "06cf0712f2c35a25c59d38b7d0e0aca8cda3d57b214d4cd1b69608b725a7a240"
+      "bytes": 38157,
+      "sha256": "b9b86a46dfcbc8b577a3148613669a92840569503d29ecd80c5ef7877762de86"
     },
     "provenance/MANUSCRIPT.diff": {
       "bytes": 1494,
@@ -710,12 +710,12 @@
       "sha256": "d6ca06b556e38e90babb5464af131e0a38428e92cf681350a0501190119fcfbd"
     },
     "RELEASE_NOTES.md": {
-      "bytes": 2021,
-      "sha256": "4590c102d76b3538e94f9918f7dbadf7dad3140a8065b5601f0e99470a19f7fa"
+      "bytes": 2122,
+      "sha256": "a27bbbc48bc3f19d1d5c963d289399050ab5ca6cb4746128c084d07931441393"
     },
     "REPRODUCE.md": {
-      "bytes": 3188,
-      "sha256": "1c71d8842f625db37d15ece2aab08651605ca175113b864954e3fab69a7f83b1"
+      "bytes": 3161,
+      "sha256": "207cc4427ba2ae11b3f17970d279fe5b1a1bd4015ee770956d92a710c83830ae"
     },
     "requirements-optional.txt": {
       "bytes": 28,
@@ -770,8 +770,8 @@
       "sha256": "0ed252bfc7abbb11965bf9a878d11cd61f7c322e81b79fec8e1f2b535fae5bbd"
     },
     "VERSION.json": {
-      "bytes": 2430,
-      "sha256": "cf89c904a601e2fd99be53cf8513d6763e98468b908a95d8ddd018e1924bfa5b"
+      "bytes": 2610,
+      "sha256": "17ca3718873c6c6f90cb731471cf033e1b18fa9712ac621d29ad0e200341905f"
     },
     "companion/scalar/validation/independent_edge_check.py": {
       "bytes": 3074,

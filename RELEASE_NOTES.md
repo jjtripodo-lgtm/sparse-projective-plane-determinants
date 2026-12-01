@@ -6,7 +6,7 @@ Version 1.1.0 revises the exposition of the manuscript. The theorem, the constan
 
 New in this release:
 
-- A fresh from-source Lean build of the version-1.0.0 sources on their original pin, and of the ported sources. Both passed.
+- All 98 version-1.0.0 Lean modules compiled from source on their original pin. The top-level command exited nonzero because the old library glob expects an absent root module. The ported package passed the full `lake build`.
 - In the Lean repository: `Challenge.lean`, `Solution.lean`, `comparator.json` and `formalization.yaml`; `lake comparator` accepts the pair locally with three kernels.
 
 Not claimed: external human peer review, a registry entry, or a priority determination. Version 1.1.0 has not been posted to Hexagon; the published Hexagon record `2610.00457v1` is version 1.0.0. `VERSION.json` records the status.

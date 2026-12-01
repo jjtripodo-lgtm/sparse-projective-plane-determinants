@@ -21,8 +21,9 @@
 How large can the determinant of an $n\times n$ matrix with entries in $\{0,1\}$ be if the matrix has at most
 $rn$ ones, with no restriction on individual rows or columns? For an integer $r\ge 3$ put $v=r^2-r+1$ and
 $D_r=r\,(r-1)^{(v-1)/2}$, the absolute determinant of the incidence matrix of a projective plane of order $r-1$
-whenever such a plane exists. We prove that for every $3\le r\le 14$ the answer is at most $D_r^{\,n/v}$,
-which is what direct sums of plane incidence matrices achieve. More precisely, every $n\times n$ binary matrix
+whenever such a plane exists. We prove that for every $3\le r\le 14$ the answer is at most $D_r^{\,n/v}$.
+At positive order, direct sums of plane incidence matrices attain this bound exactly when such a plane exists
+and $v$ divides $n$. More precisely, every $n\times n$ binary matrix
 $A$ with $e$ ones satisfies
 \[
 |\det A|\le \exp\!\bigl(n\,\ell_r+\alpha_r\,(e-rn)\bigr),\qquad \ell_r=\tfrac1v\log D_r,
@@ -58,7 +59,9 @@ has three ones per row and determinant $D_3=3\cdot 2^3=24$. A direct sum of $n/v
 $n\times n$ binary matrix with exactly $rn$ ones and $|\det|=D_r^{\,n/v}$.
 
 \paragraph{The result.}
-We prove that for $3\le r\le 14$ these examples are optimal for every $n$, and are the only optimal matrices.
+We prove that for $3\le r\le 14$ the bound $D_r^{\,n/v}$ holds for every $n$. At positive order the bound is
+attained precisely by these examples, up to row and column permutations. Thus attainment requires a plane of
+order $r-1$ and divisibility of $n$ by $v$.
 The statement we actually prove (Theorem~\ref{thm:main}) is stronger: it bounds $|\det A|$ for \emph{every}
 number of ones $e$, by an expression that grows by the factor $e^{\alpha_r}$ for each additional one. This
 \emph{all-count} form is not a luxury. The proof removes low-degree rows by cofactor expansion, and a cofactor
@@ -588,9 +591,10 @@ The formal route to Lemma~\ref{lem:edge} differs from the certificate of this pa
 inequalities checked by the Lean kernel for degrees up to $3r$ and an analytic bound for larger degrees. The
 concrete theorems above discharge every scalar premise.
 
-On 1 December 2026 the Lean sources published with version~1.0 were built from source with Lean 4.31.0-rc1, and
-their port to Lean 4.35.0-rc2 was built from source as well; in both builds the theorems depend only on the
-standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. For the ported sources,
+On 1 December 2026 all 98 proof modules published with version~1.0 compiled from source with Lean 4.31.0-rc1.
+The old top-level \texttt{lake build} exited nonzero because the library glob also expects a root module absent
+from version~1.0. The full build of the port to Lean 4.35.0-rc2 succeeded. In both replays the checked theorems depend
+only on the standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. For the ported sources,
 \texttt{lake comparator} accepted \texttt{Solution} against \texttt{Challenge} with the Lean kernel and the two
 independent kernels bundled with the toolchain. These are local runs by the author's tools, not an external
 registration.

@@ -8,7 +8,7 @@ mkdir -p .reproduce
 python3 build_paper.py
 ```
 
-The build writes .reproduce/manuscript/paper.pdf and preserves the frozen paper.pdf. With TeX Live 2023 (pdfTeX 1.40.25) and Latin Modern, the output is byte-identical to the committed `paper.pdf`; this was checked for version 1.1.0 by two independent builds. Across TeX installations typography and PDF bytes may differ; inspect the full output and the recorded tool version. No shell escape is enabled.
+The build writes `.reproduce/manuscript/paper.pdf` and preserves the committed `paper.pdf`. The final version 1.1.0 PDF was reproduced byte for byte in two builds with TeX Live 2025/dev (pdfTeX 1.40.26) and Latin Modern. Across TeX installations typography and PDF bytes may differ. The script records the tool version and output hash in `BUILD.json`. It disables shell escape.
 
 The proof-critical scalar check uses Python 3.10 or later and the standard library:
 
