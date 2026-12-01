@@ -37,7 +37,16 @@
   },
   "fresh_lean_replay_note": "All 98 frozen 1.0.0 modules compiled from source on Lean 4.31.0-rc1. The old top-level build exited nonzero because its library glob expects an absent root module. The port passed the full Lean 4.35.0-rc2 build and local Comparator. See verification/FRESH_LEAN_REPLAY_2026-12-01.md.",
   "lean_repository": "https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean",
-  "hexagon_v2_status": "NOT_SUBMITTED",
-  "palomar_status": "NOT_SUBMITTED_LOCAL_COMPARATOR_PASS",
-  "manuscript_date": "2026-12-01"
+  "hexagon_v2_status": "SUBMITTED_AWAITING_MODERATOR_REVIEW",
+  "palomar_status": "SUBMITTED_MECHANICAL_VERIFICATION",
+  "manuscript_date": "2026-12-01",
+  "lean_commit": "abdb961c27679d2ba91922d340d1296e13ac2ee2",
+  "hexagon_v2_submission": {
+    "work_id": "2610.00457",
+    "requested_version": 2,
+    "received_at": "2026-12-01T16:27:00Z",
+    "timestamp_precision": "minute",
+    "source_package_sha256": "eae61917f6a06de7e462ceede72e78fcac9d0cb85a62927a89fb9be85e9aae07"
+  },
+  "palomar_preflight_url": "https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/actions/runs/46690367827"
 }
