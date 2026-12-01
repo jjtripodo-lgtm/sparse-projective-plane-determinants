@@ -33,18 +33,18 @@ Individual row and column degrees need **not** be bounded by `r`. The proof give
 
 - The written proof has not been peer reviewed.
 - The exact scalar certificate (Lemma 5 and the peeling margins) reruns in a few seconds from the standard library; see [REPRODUCE.md](REPRODUCE.md).
-- The Lean formalization was built from source on 1 December 2026, and `lake comparator` accepted the Solution against the one-page [Challenge.lean](Challenge.lean) with three kernels. See [FORMAL_SCOPE.md](FORMAL_SCOPE.md).
+- The Lean formalization was built from source on 1 December 2026, and `lake comparator` accepted the Solution against the short [Challenge.lean](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/main/Challenge.lean) of the [Lean repository](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean) with three kernels. See [FORMAL_SCOPE.md](FORMAL_SCOPE.md).
 - None of this is an independent specialist review, a journal acceptance or a priority certification.
 
 ## Useful independent review tasks
 
 Any one of these is valuable on its own:
 
-1. Read [Challenge.lean](Challenge.lean) and check that its five statements say what Theorem 1 and Corollary 2 say.
+1. Read [Challenge.lean](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean/blob/main/Challenge.lean) and check that its seven statements say what Theorem 1 and Corollary 2 say.
 2. Run the exact scalar checker and compare the reconstructed certificate to its committed JSON.
 3. Check Section 3 of the paper: the trace expansion and the inequality used for the term `Q`.
 4. Check the equality argument of Section 7, including the distinction between a **global** budget of ones and per-row or per-column constraints.
-5. Rebuild the Lean project and rerun Comparator, independently of the recorded receipt.
+5. Rebuild the [Lean project](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean) and rerun Comparator, independently of the recorded receipt.
 
 A precise counterexample or flaw report is welcome. AI assistance is disclosed in the paper and in [AI_ASSISTANCE.md](AI_ASSISTANCE.md).
 

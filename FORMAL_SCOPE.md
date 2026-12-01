@@ -1,8 +1,12 @@
 # Formal assurance
 
+## Where the formalization is
+
+The maintained Lean 4 formalization is the public repository [sparse-binary-determinant-bounds-lean](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean) (Lean 4.35.0-rc2, Mathlib pinned). This paper repository keeps, unchanged under `companion/`, the Lean sources published with manuscript version 1.0.0 (Lean 4.31.0-rc1); the Lean repository is their port.
+
 ## What is machine-checked
 
-`Challenge.lean` states five theorems about real `n x n` matrices whose entries are each `0` or `1`, for `3 <= r <= 14` and every `n`:
+`Challenge.lean` of the Lean repository states seven theorems about real `n x n` matrices whose entries are each `0` or `1`, for `3 <= r <= 14` and every `n`:
 
 | Lean name (namespace `SparseDeterminant`) | Paper |
 |---|---|
@@ -11,19 +15,17 @@
 | `det_le_budget` | Corollary 2, total-budget bound |
 | `det_lt_budget_of_not_dvd` | Corollary 2, strictness when `v` does not divide `n` |
 | `bruhn_rautenbach` | Corollary 2 at `r = 3`: `24^(n/7)` |
+| `det_eq_all_count_iff` | Theorem 1, equality case, in row-class form |
+| `det_eq_budget_iff` | Corollary 2, equality in the budget bound, in row-class form |
 
-`Challenge.lean` imports only Mathlib and defines three constants (`gamma`, `slope`, `rate`) by explicit formulas. `Solution.lean` proves the five statements from the 98-module development in `SparseComponent/`.
+The row-class form of equality: every class of rows connected by sharing a column has exactly `r^2 - r + 1` rows, each of degree `r`, any two sharing exactly one column. `Challenge.lean` imports only Mathlib and writes out every definition it uses.
 
-On 1 December 2026 the project was built from source on Lean 4.35.0-rc2, and `lake comparator` accepted `Solution` against `Challenge` with the Lean kernel, NanoDa and con-ron, permitting only `propext`, `Quot.sound` and `Classical.choice`. The frozen version-1.0.0 sources were also rebuilt on their original Lean 4.31.0-rc1 pin. Receipt: `verification/FRESH_LEAN_REPLAY_2026-12-01.md`.
-
-## What is formalized but not in the Challenge
-
-The equality classification: `SparseComponent.TotalFamily.literal_real_total_family_equality_iff` and `determinant_real_total_family_equality_iff`. Equality holds if and only if every class of rows connected by sharing a column has exactly `r^2 - r + 1` rows, each of degree `r`, any two sharing exactly one column. These statements use definitions of the development (`component`, `PlaneRows`, `binaryLift`), so they are not part of the small audited statement file.
+On 1 December 2026 the Lean repository was built from source, and `lake comparator` accepted `Solution` against `Challenge` with the Lean kernel, NanoDa and con-ron, permitting only `propext`, `Quot.sound` and `Classical.choice`. The version-1.0.0 sources in `companion/` were rebuilt from source on their original pin the same day. Receipt: `verification/FRESH_LEAN_REPLAY_2026-12-01.md`.
 
 ## What is not formalized
 
 - The existence or nonexistence of projective planes of any order, and hence the attainment statements of Corollary 2.
-- The passage from the row-component description of equality to the block-diagonal form with `B^T B = tI + J` (Section 7 of the paper, paragraph "Square blocks").
+- The passage from the row-class description of equality to the block-diagonal form with `B^T B = tI + J` (Section 7 of the paper, paragraph "Square blocks").
 - Anything for density 2, density 15 or above.
 
 ## Limits

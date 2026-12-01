@@ -2,7 +2,7 @@
 
 John Tripodo | [ORCID](https://orcid.org/0009-0006-9180-4953) | manuscript version 1.1.0 (1 December 2026)
 
-**Start here:** [paper.pdf](paper.pdf) (version 1.1.0) · [Challenge.lean](Challenge.lean) (the formal statements, one page) · [Reader guide](READER_GUIDE.md) · [What changed](CHANGES.md)
+**Start here:** [paper.pdf](paper.pdf) (version 1.1.0) · [Lean formalization](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean) (formal statements in its `Challenge.lean`) · [Reader guide](READER_GUIDE.md) · [What changed](CHANGES.md)
 
 **Published record:** [Hexagon preprint hexagon:2610.00457v1](https://hexagonmath.org/2610.00457v1) is manuscript version 1.0.0 ([pinned PDF](https://github.com/jjtripodo-lgtm/sparse-projective-plane-determinants/blob/3e247aa28d47cb40f252f22df3db143d0bc8ceac/paper.pdf)). Version 1.1.0 has the same theorem and proof with a revised exposition; it has not yet been posted to Hexagon. Hexagon is a moderated preprint server, not peer review.
 
@@ -30,24 +30,20 @@ Not proved here: density 15, any all-density statement, and the existence or non
 |---|---|---|
 | Written proof, [paper.pdf](paper.pdf) | Theorem and equality classification | Not peer reviewed |
 | Exact-integer certificate, `companion/scalar/` | The one computer-assisted lemma of the written proof | Reproduces in seconds; see [REPRODUCE.md](REPRODUCE.md) |
-| Lean 4 formalization, 98 proof modules | The inequalities (compared via [Challenge.lean](Challenge.lean)) and the equality classification (project definitions) | Built from source 1 Dec 2026; standard axioms only |
-| `lake comparator` | `Solution` proves exactly the `Challenge` statements | Passed locally with three kernels; not yet a registry entry |
+| Lean 4 formalization, [sparse-binary-determinant-bounds-lean](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean) | The inequalities and the equality cases (in row-class form) | Built from source 1 Dec 2026; standard axioms only |
+| `lake comparator` on that repository | `Solution` proves exactly the `Challenge` statements | Passed locally with three kernels; not yet a registry entry |
 
 Details and limits are in [FORMAL_SCOPE.md](FORMAL_SCOPE.md) and [verification/FRESH_LEAN_REPLAY_2026-12-01.md](verification/FRESH_LEAN_REPLAY_2026-12-01.md). A machine check certifies the formal statements. It does not establish novelty, and no independent human review of the mathematics has taken place.
 
 ## Repository layout
 
 - `paper.tex`, `paper.pdf`, `build_paper.py`: the manuscript and its deterministic build.
-- `Challenge.lean`, `Solution.lean`, `comparator.json`, `formalization.yaml`: the Palomar-style statement surface, its proofs and metadata.
-- `SparseComponent/`: the Lean proof development (Lean 4.35.0-rc2, Mathlib pinned in `lake-manifest.json`).
 - `companion/scalar/`: the exact scalar certificate of the written proof and its independent controls.
-- `scripts/`: `run_comparator.sh` (local Comparator run) and `check_port.py` (shows the Lean sources are a mechanical port of the frozen version-1.0.0 sources).
+- `companion/SparseComponent/` and the other files under `companion/`: the Lean sources published with version 1.0.0 (Lean 4.31.0-rc1), kept unchanged. They were rebuilt from source on 1 December 2026. The maintained formalization, ported to Lean 4.35.0-rc2 with a `Challenge`/`Solution` pair, is in the [Lean repository](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean).
 - `verification/`, `provenance/`, `publication_history/`: receipts and history.
-
-The frozen Lean sources of version 1.0.0 (Lean 4.31.0-rc1) are in git history at commit `4b6c73baa4fb6afdaac83d114cea82987a39c6ec`, directory `companion/`. They were removed from the working tree because every Lean file in a registry submission must use the Lean module system; see [PORT_NOTES.md](PORT_NOTES.md).
 
 ## Licence and citation
 
-Code and formalization: MIT ([LICENSE](LICENSE)). Manuscript (`paper.tex`, `paper.pdf`): CC BY 4.0. See [RIGHTS.md](RIGHTS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Citation metadata is in [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). John Tripodo is the sole named author; AI assistance is disclosed in the paper and in [AI_ASSISTANCE.md](AI_ASSISTANCE.md).
+Manuscript (`paper.tex`, `paper.pdf`): CC BY 4.0. Code and formalization: MIT. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Citation metadata is in [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). John Tripodo is the sole named author; AI assistance (ChatGPT/Codex and Claude, directed by John Tripodo) is disclosed in the paper and in [AI_ASSISTANCE.md](AI_ASSISTANCE.md).
 
 Run `python3 verify_package.py` to check the file manifest. That command checks files and hashes; it does not certify a proof.

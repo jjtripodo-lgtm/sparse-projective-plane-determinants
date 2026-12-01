@@ -4,8 +4,8 @@
   "status": "AVAILABLE_ON_GITHUB",
   "original_tex_sha256": "6939b573f037decad45669141e038010a86a1ab1e163af2e2d4e003e4152385a",
   "original_pdf_sha256": "fd1ccc7d20492692c33e8c339b6191152f1773f47d3cbd2c4de99c788d36bb92",
-  "paper_tex_sha256": "4e6010d1cc4f62cfeadf52e0c2a23aebdd94a05b2c749667e246685ed9a16c36",
-  "paper_pdf_sha256": "416cfd26ad75f304ae82f64e60864871699d11cdfbcf58de2b770f75360dc03b",
+  "paper_tex_sha256": "06cf0712f2c35a25c59d38b7d0e0aca8cda3d57b214d4cd1b69608b725a7a240",
+  "paper_pdf_sha256": "acb1e91288c055668a292715d4753aeb52cb90c82c82a005365dd9dda5e52845",
   "paper_doi": null,
   "software_doi": null,
   "hexagon_id": "2610.00457v1",
@@ -31,11 +31,11 @@
   "version_1_0_0": {
     "paper_tex_sha256": "3983c2ef78e942fe606a4051ff1cf1419db213833bd0a0a55a244ede691c7d6d",
     "paper_pdf_sha256": "90088f96c8d64ad85b02231490787d2e1551a38755d41d0b03ef1393543af47c",
-    "git_commit_frozen_lean_sources": "4b6c73baa4fb6afdaac83d114cea82987a39c6ec",
     "hexagon_id": "2610.00457v1",
     "note": "Hexagon 2610.00457v1 is manuscript version 1.0.0."
   },
-  "fresh_lean_replay_note": "Local from-source builds on 1 December 2026 of the frozen 1.0.0 sources (Lean 4.31.0-rc1) and the ported 1.1.0 sources (Lean 4.35.0-rc2); see verification/FRESH_LEAN_REPLAY_2026-12-01.md. Not an external verification.",
+  "fresh_lean_replay_note": "Local from-source builds on 1 December 2026 of the 1.0.0 sources in companion/ (Lean 4.31.0-rc1) and of their port (Lean 4.35.0-rc2); see verification/FRESH_LEAN_REPLAY_2026-12-01.md. Not an external verification.",
+  "lean_repository": "https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean",
   "hexagon_v2_status": "NOT_SUBMITTED",
   "palomar_status": "NOT_SUBMITTED_LOCAL_COMPARATOR_PASS",
   "manuscript_date": "2026-12-01"

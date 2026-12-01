@@ -2,12 +2,12 @@
 
 John Tripodo is the sole named author. Manuscript: CC BY 4.0. Code and formalization: MIT.
 
-Version 1.1.0 revises the exposition of the manuscript and ports the Lean formalization to Lean 4.35.0-rc2. The theorem, the constants, the scalar certificate and the proof are unchanged from version 1.0.0. See `CHANGES.md` for the list of changes and `PORT_NOTES.md` for the port.
+Version 1.1.0 revises the exposition of the manuscript. The theorem, the constants, the scalar certificate and the proof are unchanged from version 1.0.0. See `CHANGES.md` for the list of changes. The Lean sources in `companion/` are unchanged; their port to Lean 4.35.0-rc2 is published separately as [sparse-binary-determinant-bounds-lean](https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean).
 
 New in this release:
 
-- A fresh from-source Lean build of the frozen version-1.0.0 sources on their original pin, and of the ported sources. Both passed.
-- `Challenge.lean`, `Solution.lean`, `comparator.json` and `formalization.yaml`; `lake comparator` accepts the pair locally with three kernels.
+- A fresh from-source Lean build of the version-1.0.0 sources on their original pin, and of the ported sources. Both passed.
+- In the Lean repository: `Challenge.lean`, `Solution.lean`, `comparator.json` and `formalization.yaml`; `lake comparator` accepts the pair locally with three kernels.
 
 Not claimed: external human peer review, a registry entry, or a priority determination. Version 1.1.0 has not been posted to Hexagon; the published Hexagon record `2610.00457v1` is version 1.0.0. `VERSION.json` records the status.
 

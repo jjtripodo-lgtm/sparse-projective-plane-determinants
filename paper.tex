@@ -495,12 +495,13 @@ earlier total-sparsity bounds cited in the introduction are not claimed as new.
 
 \paragraph{Review status.}
 This paper has not been peer reviewed. The inequalities of Theorem~\ref{thm:main} and Corollary~\ref{cor:budget}
-are machine-checked in Lean (Appendix~\ref{app:lean}); a machine check certifies the formal statements, not their
-novelty.
+and the equality case in its row-class form are machine-checked in Lean (Appendix~\ref{app:lean}); a machine
+check certifies the formal statements, not their novelty.
 
 \paragraph{AI assistance.}
-AI tools from OpenAI and Anthropic assisted mathematical exploration, proof engineering, formalisation,
-computational checking, literature research and manuscript preparation, including the revision for this version.
+AI tools (OpenAI's ChatGPT and Codex, and Anthropic's Claude), directed by the author, assisted mathematical
+exploration, proof engineering, formalisation, computational checking, literature research and manuscript
+preparation, including the revision for this version.
 The author is responsible for the mathematical statements, proofs, source comparisons, and final text.
 
 \paragraph{Changes from version 1.0.}
@@ -508,7 +509,7 @@ The theorem, the constants, the certificate and the proof are unchanged. The exp
 introduction now states the problem and the extremal examples before the history; a notation section was added;
 the steps leading to~\eqref{eq:sep} and~\eqref{eq:deficit} are written out; the edge decomposition is stated as
 Lemma~\ref{lem:split}; the anchor function is now called $\varphi$ and the majorant $h$, to avoid clashes with
-the matrix $A$ and the deficit $q_r$; and Appendix~\ref{app:lean} describes the current formal statement files.
+the matrix $A$ and the deficit $q_r$; and Appendix~\ref{app:lean} describes the formal statement files and their public repository.
 
 \appendix
 \section{Exact certificate arithmetic}\label{app:exact}
@@ -560,37 +561,39 @@ checks interval containment against exact fractions and derives~\eqref{eq:Texpan
 tangent definition. The repository README gives the commands.
 
 \section{Formal verification}\label{app:lean}
-The companion repository contains a Lean~4 formalisation with Mathlib, in $98$ proof modules. The statements
-intended for outside audit are collected in the short file \texttt{Challenge.lean}, which imports only Mathlib.
-In the namespace \texttt{SparseDeterminant} it states, for real matrices all of whose entries are $0$ or $1$:
+The inequalities and the equality cases are formalised in Lean~4 with Mathlib, in $98$ proof modules. The
+package is in the public repository
+\begin{center}
+\url{https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean}
+\end{center}
+The statements intended for outside audit are collected in its short file \texttt{Challenge.lean}, which imports
+only Mathlib. In the namespace \texttt{SparseDeterminant} it states, for real matrices all of whose entries are
+$0$ or $1$:
 \begin{itemize}
 \item \texttt{det\_le\_all\_count}: inequality~\eqref{eq:main} for $3\le r\le14$ and every $n$, with the
 constants $\gamma_r$, $\alpha_r$, $\ell_r$ written out as explicit definitions;
 \item \texttt{slope\_pos}: $\alpha_r>0$ for real $r>2$;
 \item \texttt{det\_le\_budget}: $|\det A|\le D_r^{\,n/v}$ when the number of ones is at most $rn$;
 \item \texttt{det\_lt\_budget\_of\_not\_dvd}: strict inequality in the budget bound when $v\nmid n$;
-\item \texttt{bruhn\_rautenbach}: $|\det A|\le 24^{n/7}$ when the number of ones is at most $3n$.
+\item \texttt{bruhn\_rautenbach}: $|\det A|\le 24^{n/7}$ when the number of ones is at most $3n$;
+\item \texttt{det\_eq\_all\_count\_iff} and \texttt{det\_eq\_budget\_iff}: equality holds in~\eqref{eq:main},
+respectively in the budget bound, if and only if every class of rows connected by sharing a column has exactly
+$v$ rows, each of degree $r$, any two of which share exactly one column.
 \end{itemize}
-\texttt{Solution.lean} proves these statements from the development. The equality classification of
-Theorem~\ref{thm:main} is also proved in Lean, as the theorem
-\begin{center}
-\texttt{SparseComponent.TotalFamily.literal\_real\_total\_family\_equality\_iff}
-\end{center}
-and its all-count counterpart: equality holds if and only if every class of rows connected by sharing a column has exactly $v$
-rows whose pairwise numbers of common columns are all $1$ and whose degrees are all $r$. That statement uses
-definitions of the development and is not part of \texttt{Challenge.lean}. The existence and nonexistence of
-projective planes are not formalised.
+\texttt{Solution.lean} proves these statements from the development. The equality statements are the first three
+paragraphs of Section~\ref{sec:equality}; the rearrangement into block-diagonal form (the paragraph ``Square
+blocks'') and the existence and nonexistence of projective planes are not formalised.
 
 The formal route to Lemma~\ref{lem:edge} differs from the certificate of this paper: it uses exact rational
 inequalities checked by the Lean kernel for degrees up to $3r$ and an analytic bound for larger degrees. The
 concrete theorems above discharge every scalar premise.
 
-On 1 December 2026 the frozen sources of version~1.0 were built from source with Lean 4.31.0-rc1, and the ported
-sources of this version with Lean 4.35.0-rc2; in both builds the theorems depend only on the standard axioms
-\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. For the ported sources,
+On 1 December 2026 the Lean sources published with version~1.0 were built from source with Lean 4.31.0-rc1, and
+their port to Lean 4.35.0-rc2 was built from source as well; in both builds the theorems depend only on the
+standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. For the ported sources,
 \texttt{lake comparator} accepted \texttt{Solution} against \texttt{Challenge} with the Lean kernel and the two
 independent kernels bundled with the toolchain. These are local runs by the author's tools, not an external
-registration. Source versions, dependency pins and build instructions are in the repository.
+registration.
 
 \medskip
 \begin{thebibliography}{9}

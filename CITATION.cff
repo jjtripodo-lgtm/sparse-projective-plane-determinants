@@ -8,7 +8,7 @@ authors:
   - family-names: Tripodo
     given-names: John
     orcid: https://orcid.org/0009-0006-9180-4953
-abstract: "For every integer density r from 3 through 14, a binary square matrix with e ones satisfies an explicit affine-exponential determinant bound. Under e <= r n this gives the projective-plane determinant rate, with equality precisely for direct sums of projective-plane incidence matrices of order r-1. Individual row and column degrees are unrestricted. The written proof uses an exact finite scalar certificate with rigorous unbounded-degree tails; the repository contains a Lean 4 formalization of the inequalities, built from source and accepted by lake comparator locally on 1 December 2026."
+abstract: "For every integer density r from 3 through 14, a binary square matrix with e ones satisfies an explicit affine-exponential determinant bound. Under e <= r n this gives the projective-plane determinant rate, with equality precisely for direct sums of projective-plane incidence matrices of order r-1. Individual row and column degrees are unrestricted. The written proof uses an exact finite scalar certificate with rigorous unbounded-degree tails; a Lean 4 formalization of the inequalities and equality cases is at https://github.com/jjtripodo-lgtm/sparse-binary-determinant-bounds-lean."
 keywords:
   - "sparse matrices"
   - "determinants"
